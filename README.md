@@ -2,21 +2,21 @@
 
 Freelance marketing, sustainability communications, and creative direction.
 13 years of experience across EU-funded projects, sustainability strategy,
-and brand communications. Working remote in Europe. 
+and brand communications. Working remotely in Europe.
 
+## Featured projects
 
+- [Marketing Tools](https://github.com/thislucha/marketing-tools) — CAC, customer lifetime value, and acquisition payback.
+- [Rhiza Jobs API](https://github.com/thislucha/rhiza-group-jobs-api) — climate and sustainability job board for EU, UK, and remote roles.
+- [EU Funding Eligibility Finder](https://github.com/thislucha/EU-Funding-Eligibility-Finder) — a first filter for ten EU funding programmes by organisation type, country, and focus area.
 
----
+## Sustainability tools
 
-**Projects**
+- [CSRD / ESRS Draft Generator](https://github.com/thislucha/sustainability-tools) — browser-based tool for structuring a first draft of a sustainability statement.
 
-- 🌍 [Rhiza Jobs API](https://thislucha.github.io/rhiza-group-jobs-api/) — climate & sustainability job board for EU, UK and remote roles
-- 📊 [Sustainability Tools](https://thislucha.github.io/sustainability-tools/csrd-generator/) — browser-based CSRD/ESRS report draft generator
-- 📈 [Marketing Tools](https://thislucha.github.io/marketing-tools/) — CAC vs LTV and other growth measurement calculators
-- 🇪🇺 [EU Funding Eligibility Finder](https://thislucha.github.io/EU-Funding-Eligibility-Finder/) — filters 10 EU funding programmes by organization size, country and focus area
-- 🧮 [Carbon Footprint Calculator](https://thislucha.github.io/Carbon-Footprint-Calculator-Personal/) — lightweight individual carbon footprint estimator
-- 🧮 [IE Carbon Footprint Calculator (prototype)](https://thislucha.github.io/IE-University-Carbon-Footprint-Calculator/) — source-cited, IE-branded version built for IE University's sustainability initiative
+### Carbon footprint calculators
 
----
+- [Personal Carbon Footprint Calculator](https://github.com/thislucha/Carbon-Footprint-Calculator-Personal) — a lightweight estimator based on everyday choices, including commute, housing and diet.
+- [IE University Carbon Footprint Calculator](https://github.com/thislucha/IE-University-Carbon-Footprint-Calculator) — an IE-branded prototype with six emissions categories and sources for its emission factors.
 
-[thislucha.com](#) · [rhizagroup.com](https://rhizagroup.com)
+[Rhiza Group](https://rhizagroup.com/)
