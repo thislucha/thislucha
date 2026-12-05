@@ -13,7 +13,7 @@ Campaigns, websites, and data storytelling. Currently developing my practice in 
 
 ### Earth Month 2025 · IE University
 
-![Earth Month 2025 campaign artwork: Celebrate the beauty of our planet](assets/earth-month-2025.jpg)
+<img src="assets/earth-month-2025.jpg" alt="Earth Month 2025 campaign artwork: Celebrate the beauty of our planet" width="420">
 
 *Campaign concept, visual identity, art direction, and communications.*
 
