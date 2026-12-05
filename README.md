@@ -13,7 +13,7 @@ Campaigns, websites, and data storytelling. Currently developing my practice in 
     Campaign concept, visual identity, art direction, and communications.</td>
   </tr>
   <tr>
-    <td><a href="https://www.ie.edu/sustainability/"><img src="assets/ie-sustainability-website.jpg" alt="IE University sustainability homepage showing three navigation cards for Education and Research, Institutional Sustainability, and Entrepreneurship and Innovation" width="220"></a></td>
+    <td><a href="assets/ie-sustainability-website.jpg"><img src="assets/ie-sustainability-website.jpg" alt="Full IE University sustainability homepage screenshot with the IE logo, all four navigation tabs, and the introductory content" width="220"></a></td>
     <td><strong><a href="https://www.ie.edu/sustainability/">IE University Sustainability Website</a></strong><br>
     Project Manager. I used a stakeholder questionnaire I designed to shape the content strategy, information architecture, and navigation. I selected and designed the content, created the graphics, and built the pages in Thesaurus. IE’s web team reviewed and validated the work.</td>
   </tr>
