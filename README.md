@@ -11,6 +11,7 @@ and brand communications. Working remotely in Europe.
 
 ## Featured projects
 
+- [IE University Sustainability Website](https://www.ie.edu/sustainability/) — Project Manager. I designed the stakeholder questionnaire and used the responses to shape the content strategy, information architecture, and navigation. I selected and designed the content, created the graphics, and built the pages in Thesaurus. IE’s web team reviewed and validated the work.
 - [Marketing Tools](https://github.com/thislucha/marketing-tools) — CAC, customer lifetime value, and acquisition payback.
 - [Rhiza Jobs API](https://github.com/thislucha/rhiza-group-jobs-api) — climate and sustainability job board for EU, UK, and remote roles.
 - [EU Funding Eligibility Finder](https://github.com/thislucha/EU-Funding-Eligibility-Finder) — a first filter for ten EU funding programmes by organisation type, country, and focus area.
