@@ -1,8 +1,8 @@
-### Lucía López Noriega — Thislucha / Rhiza Group / Solarpunk Bureau
+# Lucía López Noriega
 
-Freelance marketing, sustainability communications, and creative direction.
-13 years of experience across EU-funded projects, sustainability strategy,
-and brand communications. Working remotely in Europe.
+**Creative Direction & Digital Strategy**
+
+Campaigns, websites, and data storytelling. Currently developing my practice in experiential marketing.
 
 ## Websites
 
@@ -10,6 +10,12 @@ and brand communications. Working remotely in Europe.
 - [thislucha.com](https://thislucha.com/)
 
 ## Featured projects
+
+### Earth Month 2025 · IE University
+
+![Earth Month 2025 campaign artwork: Celebrate the beauty of our planet](assets/earth-month-2025.jpg)
+
+*Campaign concept, visual identity, art direction, and communications.*
 
 - [IE University Sustainability Website](https://www.ie.edu/sustainability/) — Project Manager. I designed the stakeholder questionnaire and used the responses to shape the content strategy, information architecture, and navigation. I selected and designed the content, created the graphics, and built the pages in Thesaurus. IE’s web team reviewed and validated the work.
 - [Marketing Tools](https://github.com/thislucha/marketing-tools) — CAC, customer lifetime value, and acquisition payback.
