@@ -19,4 +19,7 @@ and brand communications. Working remotely in Europe.
 - [Personal Carbon Footprint Calculator](https://github.com/thislucha/Carbon-Footprint-Calculator-Personal) — a lightweight estimator based on everyday choices, including commute, housing and diet.
 - [IE University Carbon Footprint Calculator](https://github.com/thislucha/IE-University-Carbon-Footprint-Calculator) — an IE-branded prototype with six emissions categories and sources for its emission factors.
 
-[Rhiza Group](https://rhizagroup.com/)
+## Websites
+
+- [rhizagroup.com](https://rhizagroup.com/)
+- [thislucha.com](https://thislucha.com/)
