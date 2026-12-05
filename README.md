@@ -4,18 +4,15 @@
 
 Campaigns, websites, and data storytelling. Currently developing my practice in experiential marketing.
 
-## Websites
-
-- [rhizagroup.com](https://rhizagroup.com/)
-- [thislucha.com](https://thislucha.com/)
-
 ## Featured projects
 
-### Earth Month 2025 · IE University
-
-<img src="assets/earth-month-2025.jpg" alt="Earth Month 2025 campaign artwork: Celebrate the beauty of our planet" width="420">
-
-*Campaign concept, visual identity, art direction, and communications.*
+<table>
+  <tr>
+    <td><img src="assets/earth-month-2025.jpg" alt="Earth Month 2025 campaign artwork: Celebrate the beauty of our planet" width="220"></td>
+    <td><strong>Earth Month 2025 · IE University</strong><br>
+    Campaign concept, visual identity, art direction, and communications.</td>
+  </tr>
+</table>
 
 - [IE University Sustainability Website](https://www.ie.edu/sustainability/) — Project Manager. I designed the stakeholder questionnaire and used the responses to shape the content strategy, information architecture, and navigation. I selected and designed the content, created the graphics, and built the pages in Thesaurus. IE’s web team reviewed and validated the work.
 - [Marketing Tools](https://github.com/thislucha/marketing-tools) — CAC, customer lifetime value, and acquisition payback.
@@ -30,3 +27,8 @@ Campaigns, websites, and data storytelling. Currently developing my practice in 
 
 - [Personal Carbon Footprint Calculator](https://github.com/thislucha/Carbon-Footprint-Calculator-Personal) — a lightweight estimator based on everyday choices, including commute, housing and diet.
 - [IE University Carbon Footprint Calculator](https://github.com/thislucha/IE-University-Carbon-Footprint-Calculator) — an IE-branded prototype with six emissions categories and sources for its emission factors.
+
+## Websites
+
+- [rhizagroup.com](https://rhizagroup.com/)
+- [thislucha.com](https://thislucha.com/)
