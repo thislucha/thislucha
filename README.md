@@ -4,6 +4,11 @@ Freelance marketing, sustainability communications, and creative direction.
 13 years of experience across EU-funded projects, sustainability strategy,
 and brand communications. Working remotely in Europe.
 
+## Websites
+
+- [rhizagroup.com](https://rhizagroup.com/)
+- [thislucha.com](https://thislucha.com/)
+
 ## Featured projects
 
 - [Marketing Tools](https://github.com/thislucha/marketing-tools) — CAC, customer lifetime value, and acquisition payback.
@@ -18,8 +23,3 @@ and brand communications. Working remotely in Europe.
 
 - [Personal Carbon Footprint Calculator](https://github.com/thislucha/Carbon-Footprint-Calculator-Personal) — a lightweight estimator based on everyday choices, including commute, housing and diet.
 - [IE University Carbon Footprint Calculator](https://github.com/thislucha/IE-University-Carbon-Footprint-Calculator) — an IE-branded prototype with six emissions categories and sources for its emission factors.
-
-## Websites
-
-- [rhizagroup.com](https://rhizagroup.com/)
-- [thislucha.com](https://thislucha.com/)
