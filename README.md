@@ -4,25 +4,6 @@
 
 Campaigns, websites, and data storytelling. Currently developing my practice in experiential marketing.
 
-## Featured projects
-
-<table>
-  <tr>
-    <td><img src="assets/earth-month-2025.jpg" alt="Earth Month 2025 campaign artwork: Celebrate the beauty of our planet" width="220"></td>
-    <td><strong>Earth Month 2025 · IE University</strong><br>
-    Campaign concept, visual identity, art direction, and communications.</td>
-  </tr>
-  <tr>
-    <td><a href="assets/ie-sustainability-website.jpg"><img src="assets/ie-sustainability-website.jpg" alt="Full IE University sustainability homepage screenshot with the IE logo, all four navigation tabs, and the introductory content" width="220"></a></td>
-    <td><strong><a href="https://www.ie.edu/sustainability/">IE University Sustainability Website</a></strong><br>
-    Project Manager. I used a stakeholder questionnaire I designed to shape the content strategy, information architecture, and navigation. I selected and designed the content, created the graphics, and built the pages in Thesaurus. IE’s web team reviewed and validated the work.</td>
-  </tr>
-</table>
-
-- [Marketing Tools](https://github.com/thislucha/marketing-tools) — CAC, customer lifetime value, and acquisition payback.
-- [Rhiza Jobs API](https://github.com/thislucha/rhiza-group-jobs-api) — climate and sustainability job board for EU, UK, and remote roles.
-- [EU Funding Eligibility Finder](https://github.com/thislucha/EU-Funding-Eligibility-Finder) — a first filter for ten EU funding programmes by organisation type, country, and focus area.
-
 ## Sustainability tools
 
 - [CSRD / ESRS Draft Generator](https://github.com/thislucha/sustainability-tools) — browser-based tool for structuring a first draft of a sustainability statement.
@@ -34,5 +15,6 @@ Campaigns, websites, and data storytelling. Currently developing my practice in 
 
 ## Websites
 
+- [IE University Sustainability Website](https://www.ie.edu/sustainability/)
 - [rhizagroup.com](https://rhizagroup.com/)
 - [thislucha.com](https://thislucha.com/)
