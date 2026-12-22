@@ -1,8 +1,12 @@
-# Lucía López Noriega
+# Hola! I'm Lucha 👋
 
 **Creative Direction & Digital Strategy**
 
-Campaigns, websites, and data storytelling. Currently developing my practice in experiential marketing.
+I've spent 13 years working in marketing, sustainability communications, and creative direction, in English and Spanish. I also lead tours around Europe.
+
+Here you'll find the tools I build: sustainability reporting, EU funding, carbon footprints, and marketing. Old ways for new things.
+
+Currently developing my practice in experiential marketing.
 
 ## Sustainability tools
 
