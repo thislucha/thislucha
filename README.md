@@ -23,18 +23,18 @@ Currently developing my practice in experiential marketing.
 
 ### Herramientas para pymes
 
-[Ten sustainability calculators for small businesses in Spain](https://thislucha.github.io/sustainability-tools/herramientas-pymes/), in Spanish.
+[Ten sustainability calculators for small businesses in Spain](https://herramientas.rhizagroup.com/), in Spanish.
 
-- [Huella de carbono](https://thislucha.github.io/sustainability-tools/herramientas-pymes/huella-de-carbono.html) — carbon footprint.
-- [Viajes de empresa](https://thislucha.github.io/sustainability-tools/herramientas-pymes/viajes-de-empresa.html) — business travel.
-- [Desplazamientos al trabajo](https://thislucha.github.io/sustainability-tools/herramientas-pymes/desplazamientos-al-trabajo.html) — commuting.
-- [Objetivo de reducción](https://thislucha.github.io/sustainability-tools/herramientas-pymes/objetivo-de-reduccion.html) — reduction target.
-- [Placas solares](https://thislucha.github.io/sustainability-tools/herramientas-pymes/placas-solares.html) — solar panels.
-- [Furgoneta eléctrica](https://thislucha.github.io/sustainability-tools/herramientas-pymes/furgoneta-electrica.html) — electric van.
-- [Iluminación LED](https://thislucha.github.io/sustainability-tools/herramientas-pymes/iluminacion-led.html) — LED lighting.
-- [Qué normas te afectan](https://thislucha.github.io/sustainability-tools/herramientas-pymes/normativa-de-sostenibilidad.html) — sustainability rules.
-- [Impuesto al plástico](https://thislucha.github.io/sustainability-tools/herramientas-pymes/impuesto-al-plastico.html) — plastic tax.
-- [Umbral CBAM](https://thislucha.github.io/sustainability-tools/herramientas-pymes/umbral-cbam.html) — CBAM threshold.
+- [Huella de carbono](https://herramientas.rhizagroup.com/huella-de-carbono) — carbon footprint.
+- [Viajes de empresa](https://herramientas.rhizagroup.com/viajes-de-empresa) — business travel.
+- [Desplazamientos al trabajo](https://herramientas.rhizagroup.com/desplazamientos-al-trabajo) — commuting.
+- [Objetivo de reducción](https://herramientas.rhizagroup.com/objetivo-de-reduccion) — reduction target.
+- [Placas solares](https://herramientas.rhizagroup.com/placas-solares) — solar panels.
+- [Furgoneta eléctrica](https://herramientas.rhizagroup.com/furgoneta-electrica) — electric van.
+- [Iluminación LED](https://herramientas.rhizagroup.com/iluminacion-led) — LED lighting.
+- [Qué normas te afectan](https://herramientas.rhizagroup.com/normativa-de-sostenibilidad) — sustainability rules.
+- [Impuesto al plástico](https://herramientas.rhizagroup.com/impuesto-al-plastico) — plastic tax.
+- [Umbral CBAM](https://herramientas.rhizagroup.com/umbral-cbam) — CBAM threshold.
 
 ## Marketing tools
 
