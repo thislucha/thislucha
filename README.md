@@ -4,6 +4,8 @@
 
 I've spent 13 years working in marketing, sustainability communications, and creative direction, in English and Spanish. I also lead tours around Europe.
 
+[Thislucha](https://thislucha.com/) is my professional practice as a marketer. [Solarpunk Bureau](https://solarpunkbureau.com/) is my ideas lab for the future.
+
 Here you'll find the tools I build: sustainability reporting, EU funding, carbon footprints, and marketing. Old ways for new things.
 
 Currently developing my practice in experiential marketing.
