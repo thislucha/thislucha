@@ -19,6 +19,21 @@ Currently developing my practice in experiential marketing.
 - [Personal Carbon Footprint Calculator](https://github.com/thislucha/Carbon-Footprint-Calculator-Personal) — a lightweight estimator based on everyday choices, including commute, housing and diet.
 - [IE University Carbon Footprint Calculator](https://github.com/thislucha/IE-University-Carbon-Footprint-Calculator) — an IE-branded prototype with six emissions categories and sources for its emission factors.
 
+### Herramientas para pymes
+
+[Ten sustainability calculators for small businesses in Spain](https://thislucha.github.io/sustainability-tools/herramientas-pymes/), in Spanish.
+
+- [Huella de carbono](https://thislucha.github.io/sustainability-tools/herramientas-pymes/huella-de-carbono.html) — carbon footprint.
+- [Viajes de empresa](https://thislucha.github.io/sustainability-tools/herramientas-pymes/viajes-de-empresa.html) — business travel.
+- [Desplazamientos al trabajo](https://thislucha.github.io/sustainability-tools/herramientas-pymes/desplazamientos-al-trabajo.html) — commuting.
+- [Objetivo de reducción](https://thislucha.github.io/sustainability-tools/herramientas-pymes/objetivo-de-reduccion.html) — reduction target.
+- [Placas solares](https://thislucha.github.io/sustainability-tools/herramientas-pymes/placas-solares.html) — solar panels.
+- [Furgoneta eléctrica](https://thislucha.github.io/sustainability-tools/herramientas-pymes/furgoneta-electrica.html) — electric van.
+- [Iluminación LED](https://thislucha.github.io/sustainability-tools/herramientas-pymes/iluminacion-led.html) — LED lighting.
+- [Qué normas te afectan](https://thislucha.github.io/sustainability-tools/herramientas-pymes/normativa-de-sostenibilidad.html) — sustainability rules.
+- [Impuesto al plástico](https://thislucha.github.io/sustainability-tools/herramientas-pymes/impuesto-al-plastico.html) — plastic tax.
+- [Umbral CBAM](https://thislucha.github.io/sustainability-tools/herramientas-pymes/umbral-cbam.html) — CBAM threshold.
+
 ## Marketing tools
 
 - [Marketing Tools](https://github.com/thislucha/marketing-tools) — CAC, customer lifetime value, and acquisition payback.
@@ -27,4 +42,5 @@ Currently developing my practice in experiential marketing.
 
 - [IE University Sustainability Website](https://www.ie.edu/sustainability/)
 - [rhizagroup.com](https://rhizagroup.com/)
+- [solarpunkbureau.com](https://solarpunkbureau.com/)
 - [thislucha.com](https://thislucha.com/)
